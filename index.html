@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhegina Mentari | Pinky Portfolio</title>
+    <!-- Tailwind CSS CDN v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Font Awesome untuk Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #1e1e1e; /* Background luar gelap menyerupai gambar 1000155059.jpg */
+        }
+
+        .phone-container {
+            background: #fff5f7; /* Background utama di dalam HP */
+        }
+
+        .heart-bg {
+            background-image: url("https://www.transparenttextures.com/patterns/hearts.png");
+        }
+
+        /* Custom scrollbar untuk konten di dalam mockup HP */
+        .phone-content::-webkit-scrollbar {
+            width: 4px;
+        }
+        .phone-content::-webkit-scrollbar-thumb {
+            background-color: rgba(219, 39, 119, 0.2);
+            border-radius: 10px;
+        }
+
+        .copied { 
+            background-color: #db2777 !important; 
+            color: white !important; 
+            border-color: #db2777 !important;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex items-center justify-center antialiased p-4 sm:p-8">
+
+    <!-- ================= MOCKUP IPHONE 17 PRO MAX ================= -->
+    <div class="relative w-full max-w-[412px] h-[860px] bg-[#2e2b36] rounded-[55px] p-3.5 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.9)] border-4 border-[#4a4556] flex flex-col overflow-hidden max-sm:max-w-full max-sm:h-screen max-sm:rounded-none max-sm:p-0 max-sm:border-0">
+        
+        <!-- Pembungkus Konten Layar Internal Smartphone -->
+        <div class="phone-container relative w-full h-full rounded-[42px] overflow-hidden flex flex-col max-sm:rounded-none">
+            
+            <!-- 1. TOP BAR UP (Status Jam, Signal, Battery & DYNAMIC ISLAND) -->
+            <div class="w-full h-11 bg-transparent px-8 flex items-center justify-between relative z-50 shrink-0 text-slate-900 select-none">
+                <!-- Jam Status -->
+                <span class="text-xs font-bold tracking-tight">18.55</span>
+                
+                <!-- DYNAMIC ISLAND (iPhone 17 Pro Max Style) -->
+                <div class="absolute left-1/2 -translate-x-1/2 w-[100px] h-[28px] bg-black rounded-full flex items-center justify-end pr-4 shadow-inner">
+                    <!-- Kamera Kecil di Dalam Island -->
+                    <div class="w-2.5 h-2.5 rounded-full bg-[#0d0d1a] border border-[#1a1a33]/40"></div>
+                </div>
+
+                <!-- Icon Status (Signal, Wifi, Battery) -->
+                <div class="flex items-center gap-1.5 text-[11px]">
+                    <i class="fas fa-signal"></i>
+                    <i class="fas fa-wifi"></i>
+                    <div class="w-5 h-2.5 border border-slate-900 rounded-xs p-px flex items-center">
+                        <div class="w-3.5 h-full bg-slate-900 rounded-2xs"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. KONTEN UTAMA PORTFOLIO (Bisa Di-scroll Kebawah Di Dalam HP) -->
+            <div class="phone-content flex-1 overflow-y-auto heart-bg flex flex-col">
+                
+                <!-- PROFILE / BIO HEADER -->
+                <section class="pt-6 pb-6 px-5 text-center relative overflow-hidden shrink-0">
+                    <div class="absolute -top-5 -right-5 text-pink-200 opacity-50 rotate-12" aria-hidden="true">
+                        <i class="fas fa-heart text-6xl"></i>
+                    </div>
+                    
+                    <div class="relative inline-block">
+                        <img src="WhatsApp Image 2026-04-29 at 22.35.43.jpeg"
+                             alt="Foto Profil Rhegina Mentari, Mahasiswi Sistem Informasi Universitas Mega Buana" 
+                             class="w-24 h-24 rounded-full mx-auto object-cover ring-4 ring-pink-400 ring-offset-4 shadow-xl">
+                        <div class="absolute -bottom-1 -right-1 bg-white p-1.5 rounded-full shadow-md" aria-hidden="true">
+                            <i class="fas fa-heart text-pink-500 text-xs animate-bounce"></i>
+                        </div>
+                    </div>
+                    
+                    <h1 class="text-xl font-bold mt-4 tracking-tight text-pink-700">Rhegina Mentari</h1>
+                    <p class="text-pink-700 font-bold text-[11px] mt-1 uppercase tracking-widest flex items-center justify-center gap-1">
+                        <i class="fas fa-sparkles text-[9px]" aria-hidden="true"></i> Fakultas Ilmu Komputer &bull; Sistem Informasi <i class="fas fa-sparkles text-[9px]" aria-hidden="true"></i>
+                    </p>
+                    <p class="text-slate-800 text-xs mt-3 px-4 leading-relaxed italic font-medium">
+                        "Hallo saya rhegina mentari mahasiswa Sistem Informasi universitas mega buana saya suka mengeksplorasi teknologi dan traveling dan saya suka berbagi pengalaman." ✨
+                    </p>
+                    
+                    <!-- LINK SOSMED -->
+                    <div class="mt-5 flex flex-col gap-2.5 items-center px-4">
+                        <a href="https://instagram.com/rhgnamntri.g" target="_blank" rel="noopener noreferrer"
+                           class="w-full flex items-center justify-center gap-2 bg-pink-600 hover:bg-pink-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-md transition-all active:scale-95">
+                            <i class="fab fa-instagram text-sm"></i> @rhgnamntri.g
+                        </a>
+
+                        <a href="https://wa.me/081376364685" target="_blank" rel="noopener noreferrer"
+                           class="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-md transition-all active:scale-95">
+                            <i class="fab fa-whatsapp text-sm"></i> WhatsApp
+                        </a>
+                        
+                        <button onclick="copyToClipboard()" id="btnCopy"
+                                class="w-full flex items-center justify-center gap-2 bg-white text-pink-700 font-bold text-xs px-4 py-2.5 rounded-xl border border-pink-200 shadow-2xs hover:bg-pink-50 transition cursor-pointer">
+                            <i class="fas fa-link"></i> <span id="textCopy">Salin Link Portofolio</span>
+                        </button>
+                    </div>
+                </section>
+
+                <!-- AREA BADAN HALAMAN (WHITE CANVAS) -->
+                <div class="bg-white/95 px-5 pb-12 pt-4 flex-1 space-y-10 rounded-t-[32px] shadow-inner">
+                    
+                    <!-- RIWAYAT PENDIDIKAN -->
+                    <section id="pendidikan">
+                        <div class="flex items-center gap-2.5 mb-5">
+                            <div class="w-8 h-8 rounded-lg bg-pink-600 flex items-center justify-center text-white text-xs shadow-md">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <h2 class="text-sm font-bold text-gray-900">Riwayat Pendidikan</h2>
+                        </div>
+                        
+                        <div class="space-y-5 border-l-2 border-pink-100 pl-4 ml-4">
+                            <div class="relative">
+                                <div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-pink-600 ring-4 ring-pink-50"></div>
+                                <span class="text-[9px] font-bold text-pink-700 bg-pink-50 px-1.5 py-0.5 rounded">Sekarang</span>
+                                <h3 class="font-bold text-xs mt-1.5 text-gray-900">Mahasiswa S1</h3>
+                                <p class="text-[11px] text-slate-700 font-medium">Sistem Informasi — Universitas Mega Buana Palopo</p>
+                            </div>
+                            <div class="relative">
+                                <div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-pink-300"></div>
+                                <h3 class="font-bold text-xs text-gray-900">SMKS Al-Razi Sinar Harapan Medan</h3>
+                                <p class="text-[11px] text-slate-700 font-medium">Sekolah Menengah Kejuruan Swasta</p>
+                            </div>
+                            <div class="relative">
+                                <div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-pink-300"></div>
+                                <h3 class="font-bold text-xs text-gray-900">SMPN 2 Bua</h3>
+                                <p class="text-[11px] text-slate-700 font-medium">Sekolah Menengah Pertama</p>
+                            </div>
+                            <div class="relative">
+                                <div class="absolute -left-[21px] top-1 w-2.5 h-2.5 rounded-full bg-pink-300"></div>
+                                <h3 class="font-bold text-xs text-gray-900">SDN Karubaga Papua</h3>
+                                <p class="text-[11px] text-slate-700 font-medium">Sekolah Dasar Negeri</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- KEMAMPUAN (SKILLS) -->
+                    <section id="kemampuan">
+                        <div class="flex items-center gap-2.5 mb-4">
+                            <div class="w-8 h-8 rounded-lg bg-pink-600 flex items-center justify-center text-white text-xs shadow-md">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <h2 class="text-sm font-bold text-gray-900">Kemampuan (Skills)</h2>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="bg-pink-50 text-pink-950 text-[10px] font-bold px-2.5 py-1.5 rounded-lg border border-pink-100">Analisis Sistem</span>
+                            <span class="bg-pink-50 text-pink-950 text-[10px] font-bold px-2.5 py-1.5 rounded-lg border border-pink-100">Manajemen Database</span>
+                            <span class="bg-pink-50 text-pink-950 text-[10px] font-bold px-2.5 py-1.5 rounded-lg border border-pink-100">HTML & CSS</span>
+                            <span class="bg-pink-50 text-pink-950 text-[10px] font-bold px-2.5 py-1.5 rounded-lg border border-pink-100">UI/UX Design</span>
+                            <span class="bg-pink-50 text-pink-950 text-[10px] font-bold px-2.5 py-1.5 rounded-lg border border-pink-100">Public Speaking</span>
+                        </div>
+                    </section>
+
+                    <!-- ORGANISASI & PROJECT -->
+                    <section id="pengalaman" class="space-y-4">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-8 h-8 rounded-lg bg-pink-600 flex items-center justify-center text-white text-xs shadow-md">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h2 class="text-sm font-bold text-gray-800">Organisasi & Project</h2>
+                        </div>
+                        
+                        <div class="bg-pink-50/40 p-3 rounded-2xl border border-pink-100 shadow-2xs">
+                            <img src="organisasi.jpeg" alt="Dokumentasi aktivitas organisasi" class="w-full h-32 object-cover rounded-xl mb-2">
+                            <span class="text-[9px] font-bold text-pink-800 bg-white px-2 py-0.5 rounded border border-pink-100 uppercase">Organisasi</span>
+                            <h3 class="font-bold text-xs mt-1 text-gray-900">Bendahara Kelas</h3>
+                            <p class="text-[10px] text-slate-500 font-medium">Periode 2025</p>
+                        </div>
+
+                        <div class="bg-pink-50/40 p-3 rounded-2xl border border-pink-100 shadow-2xs">
+                            <img src="Cuplikan layar 2026-05-16 001142.png" alt="Sitemap Project" class="w-full h-32 object-cover rounded-xl mb-2">
+                            <span class="text-[9px] font-bold text-pink-800 bg-white px-2 py-0.5 rounded border border-pink-100 uppercase">Project</span>
+                            <h3 class="font-bold text-xs mt-1 text-gray-900">UI/UX Designer - Web Responsif</h3>
+                            <p class="text-[10px] text-slate-500 font-medium">Mei 2026</p>
+                        </div>
+                    </section>
+
+                    <!-- TRAVELING LOG -->
+                    <section id="provinsi">
+                        <div class="flex items-center gap-2.5 mb-3">
+                            <div class="w-8 h-8 rounded-lg bg-pink-600 flex items-center justify-center text-white text-xs shadow-md">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <h2 class="text-sm font-bold text-gray-900">Traveling Log</h2>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="relative rounded-xl overflow-hidden h-20 border border-white shadow-xs"><img src="kalteng.jpeg" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/60 flex items-end p-1.5"><p class="text-white text-[9px] font-bold">Kalteng</p></div></div>
+                            <div class="relative rounded-xl overflow-hidden h-20 border border-white shadow-xs"><img src="papua2.jpeg" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/60 flex items-end p-1.5"><p class="text-white text-[9px] font-bold">Papua</p></div></div>
+                            <div class="relative rounded-xl overflow-hidden h-20 border border-white shadow-xs"><img src="jakarta.jpeg" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/60 flex items-end p-1.5"><p class="text-white text-[9px] font-bold">DKI Jakarta</p></div></div>
+                            <div class="relative rounded-xl overflow-hidden h-20 border border-white shadow-xs"><img src="sumut.jpeg" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/60 flex items-end p-1.5"><p class="text-white text-[9px] font-bold">Sumut</p></div></div>
+                            <div class="relative rounded-xl overflow-hidden h-16 border border-white shadow-xs col-span-2"><img src="sulsel2.jpeg" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-t from-black/60 flex items-end p-1.5"><p class="text-white text-[9px] font-bold">Sulawesi Selatan</p></div></div>
+                        </div>
+                    </section>
+
+                    <!-- FOOTER INTERNAL LAYAR HP -->
+                    <footer class="text-center pt-4 border-t border-pink-100/60 select-none">
+                        <p class="text-[9px] text-pink-700 font-bold tracking-widest uppercase">&copy; 2026 &bull; Rhegina Mentari</p>
+                    </footer>
+                </div>
+            </div>
+
+            <!-- 3. SAFARI BROWSER BOTTOM NAVIGATION BAR (Sesuai Gambar 1000155059.jpg) -->
+            <div class="w-full bg-[#2c2c2e]/95 border-t border-white/10 pt-2 pb-5 px-4 flex flex-col gap-2 shrink-0 select-none z-50 text-white">
+                <!-- URL Address Bar -->
+                <div class="w-full bg-[#1c1c1e] rounded-xl h-8 flex items-center justify-between px-3 text-xs text-gray-300">
+                    <span class="text-gray-400 font-medium">A<span class="text-sm">A</span></span>
+                    <div class="flex items-center gap-1.5 text-gray-200">
+                        <i class="fas fa-lock text-[10px] text-gray-400"></i>
+                        <span class="tracking-wide">gimupp.github.io</span>
+                    </div>
+                    <i class="fas fa-redo text-[10px] text-gray-400"></i>
+                </div>
+                
+                <!-- Action Buttons (Back, Forward, Share, Bookmarks, Tabs) -->
+                <div class="w-full flex items-center justify-between px-4 pt-1 text-base text-pink-400">
+                    <button class="hover:opacity-70"><i class="fas fa-chevron-left"></i></button>
+                    <button class="hover:opacity-70"><i class="fas fa-chevron-right"></i></button>
+                    <button class="hover:opacity-70"><i class="fas fa-external-link-alt text-[15px]"></i></button>
+                    <button class="hover:opacity-70"><i class="far fa-book-open text-[15px]"></i></button>
+                    <button class="hover:opacity-70"><i class="far fa-square text-[15px]"></i></button>
+                </div>
+            </div>
+
+            <!-- HOME INDICATOR BAR (Garis Hitam Bawah Layar iPhone) -->
+            <div class="absolute bottom-1.5 left-1/2 -translate-x-1/2 w-32 h-1 bg-white rounded-full z-50 max-sm:bg-black"></div>
+
+        </div>
+    </div>
+
+    <!-- SCRIPT SALIN LINK -->
+    <script>
+        function copyToClipboard() {
+            const currentUrl = window.location.href;
+            navigator.clipboard.writeText(currentUrl).then(() => {
+                const btn = document.getElementById('btnCopy');
+                const text = document.getElementById('textCopy');
+                
+                btn.classList.add('copied');
+                text.innerText = 'Tersalin Ke Hati! 💖';
+                
+                setTimeout(() => {
+                    btn.classList.remove('copied');
+                    text.innerText = 'Salin Link Portofolio';
+                }, 2000);
+            }).catch(err => {
+                console.error('Gagal menyalin: ', err);
+            });
+        }
+    </script>
+</body>
+</html>
